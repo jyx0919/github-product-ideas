@@ -26,26 +26,38 @@
     "44662669": {
       "fullName": "dbeaver/dbeaver",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 52268,
           "forks": 4441,
           "openIssues": 3341
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 52513,
+          "forks": 4467,
+          "openIssues": 3340
         }
       ]
     },
     "156613410": {
       "fullName": "avaje/avaje-inject",
       "firstSeenAt": "2026-11-02T06:23:47.462Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 322,
           "forks": 29,
           "openIssues": 10
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 323,
+          "forks": 31,
+          "openIssues": 13
         }
       ]
     },
@@ -62,29 +74,29 @@
         }
       ]
     },
-    "235901813": {
-      "fullName": "PostHog/posthog",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
+    "250181033": {
+      "fullName": "vedb/vedb-store",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 40340,
-          "forks": 3525,
-          "openIssues": 5858
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 1,
+          "openIssues": 1
         }
       ]
     },
-    "275651090": {
-      "fullName": "proginosko/LeechBlockNG-edge",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
+    "257939325": {
+      "fullName": "Jasonnor/automation-scripts-collection",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 10,
-          "forks": 3,
-          "openIssues": 3
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 6,
+          "forks": 1,
+          "openIssues": 0
         }
       ]
     },
@@ -120,12 +132,6 @@
       "lastSeenAt": "2026-11-09T06:49:50.644Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 34,
-          "forks": 7,
-          "openIssues": 13
-        },
-        {
           "capturedAt": "2026-11-09T06:49:50.644Z",
           "stars": 34,
           "forks": 7,
@@ -146,16 +152,35 @@
         }
       ]
     },
+    "463810311": {
+      "fullName": "jamesjohnmcguire/DigitalZenWorks.Database.ToolKit",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 2,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
     "515204860": {
       "fullName": "infiniflow/infinity",
       "firstSeenAt": "2026-11-02T06:23:47.462Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 4754,
           "forks": 457,
           "openIssues": 152
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 4772,
+          "forks": 462,
+          "openIssues": 31
         }
       ]
     },
@@ -201,13 +226,19 @@
     "638951438": {
       "fullName": "comet-ml/opik",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 23110,
           "forks": 1921,
           "openIssues": 198
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 23488,
+          "forks": 1969,
+          "openIssues": 241
         }
       ]
     },
@@ -237,29 +268,16 @@
         }
       ]
     },
-    "685036027": {
-      "fullName": "ChristophWeigert/lab",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
+    "694350595": {
+      "fullName": "nrpy/nrpy",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 4,
-          "forks": 0,
-          "openIssues": 1
-        }
-      ]
-    },
-    "705727306": {
-      "fullName": "LoveDoLove/LoveDoLove",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 5,
-          "forks": 0,
-          "openIssues": 1
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 32,
+          "forks": 21,
+          "openIssues": 10
         }
       ]
     },
@@ -268,12 +286,6 @@
       "firstSeenAt": "2026-10-19T04:52:25.727Z",
       "lastSeenAt": "2026-11-09T06:49:50.644Z",
       "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 3411,
-          "forks": 505,
-          "openIssues": 6
-        },
         {
           "capturedAt": "2026-11-09T06:49:50.644Z",
           "stars": 3463,
@@ -350,13 +362,19 @@
     "810861466": {
       "fullName": "0xPlaygrounds/rig",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 9040,
           "forks": 1006,
           "openIssues": 103
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 9232,
+          "forks": 1030,
+          "openIssues": 66
         }
       ]
     },
@@ -365,12 +383,6 @@
       "firstSeenAt": "2026-10-19T04:52:25.727Z",
       "lastSeenAt": "2026-11-09T06:49:50.644Z",
       "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 20
-        },
         {
           "capturedAt": "2026-11-09T06:49:50.644Z",
           "stars": 0,
@@ -382,10 +394,16 @@
     "833365182": {
       "fullName": "micthiesen/omni",
       "firstSeenAt": "2026-11-02T06:23:47.462Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -402,19 +420,6 @@
           "stars": 0,
           "forks": 0,
           "openIssues": 6
-        }
-      ]
-    },
-    "887435804": {
-      "fullName": "Drix10/ai-resources",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 120,
-          "forks": 24,
-          "openIssues": 0
         }
       ]
     },
@@ -463,29 +468,10 @@
       "lastSeenAt": "2026-11-09T06:49:50.644Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 144,
-          "forks": 52,
-          "openIssues": 9
-        },
-        {
           "capturedAt": "2026-11-09T06:49:50.644Z",
           "stars": 153,
           "forks": 58,
           "openIssues": 11
-        }
-      ]
-    },
-    "948799734": {
-      "fullName": "no5ix/sux-mac",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 4,
-          "forks": 0,
-          "openIssues": 1
         }
       ]
     },
@@ -505,10 +491,16 @@
     "979708032": {
       "fullName": "araray/llmcore",
       "firstSeenAt": "2026-10-12T06:08:51.458Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 5,
+          "forks": 0,
+          "openIssues": 0
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 5,
           "forks": 0,
           "openIssues": 0
@@ -518,11 +510,17 @@
     "981010334": {
       "fullName": "newmassrael/scxml-core-engine",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 2,
+          "forks": 0,
+          "openIssues": 0
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 3,
           "forks": 0,
           "openIssues": 0
         }
@@ -566,26 +564,19 @@
         }
       ]
     },
-    "1019991390": {
-      "fullName": "Dreamcoder08/DreamFolio",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 2
-        }
-      ]
-    },
     "1038654632": {
       "fullName": "ferraroroberto/automation",
       "firstSeenAt": "2026-11-02T06:23:47.462Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 1
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 1
@@ -608,10 +599,16 @@
     "1057712924": {
       "fullName": "shiyuzi-ship-it/umamusumedb",
       "firstSeenAt": "2026-11-02T06:23:47.462Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 3,
+          "forks": 0,
+          "openIssues": 1
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 3,
           "forks": 0,
           "openIssues": 1
@@ -680,6 +677,19 @@
           "stars": 0,
           "forks": 0,
           "openIssues": 8
+        }
+      ]
+    },
+    "1087701084": {
+      "fullName": "AltairaLabs/PromptKit",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 12,
+          "forks": 3,
+          "openIssues": 18
         }
       ]
     },
@@ -787,32 +797,6 @@
         }
       ]
     },
-    "1142264053": {
-      "fullName": "msyyc/productivity-tool",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1144216153": {
-      "fullName": "28yu/Revit-Add-ins",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 1
-        }
-      ]
-    },
     "1145261860": {
       "fullName": "sympoies/nils-cli",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -842,10 +826,16 @@
     "1146123585": {
       "fullName": "YahyaSaadaoui/Nettimer",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 4
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 4
@@ -878,6 +868,19 @@
         }
       ]
     },
+    "1149370855": {
+      "fullName": "ShaderTranspiler/stc",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 21
+        }
+      ]
+    },
     "1163411764": {
       "fullName": "swoyamsiddhi/swoyamsiddhi",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -904,55 +907,54 @@
         }
       ]
     },
-    "1169294894": {
-      "fullName": "luceat-lux-vestra/zMyBatis",
-      "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+    "1168717672": {
+      "fullName": "NitPaul/portfolio",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
       "snapshots": [
         {
-          "capturedAt": "2026-11-02T06:23:47.462Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 6
-        }
-      ]
-    },
-    "1173466066": {
-      "fullName": "codercops/chatcops",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 15,
-          "forks": 17,
-          "openIssues": 14
-        }
-      ]
-    },
-    "1180139997": {
-      "fullName": "connect-via-ai/mcp-server",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
+          "capturedAt": "2026-11-23T07:51:37.046Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
         }
       ]
     },
+    "1169294894": {
+      "fullName": "luceat-lux-vestra/zMyBatis",
+      "firstSeenAt": "2026-10-09T11:37:23.334Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 6
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 1
+        }
+      ]
+    },
     "1180571600": {
       "fullName": "agentscope-ai/agentscope-go",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 68,
           "forks": 16,
           "openIssues": 11
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 83,
+          "forks": 23,
+          "openIssues": 19
         }
       ]
     },
@@ -1021,6 +1023,19 @@
         }
       ]
     },
+    "1185578390": {
+      "fullName": "Naveen2070/project_crucible",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 36,
+          "forks": 0,
+          "openIssues": 7
+        }
+      ]
+    },
     "1191016037": {
       "fullName": "MrBildo/collabhost",
       "firstSeenAt": "2026-10-26T04:57:45.012Z",
@@ -1073,19 +1088,6 @@
         }
       ]
     },
-    "1196478308": {
-      "fullName": "jeffbai996/ticker-tape-web",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1200628197": {
       "fullName": "meshbox-studio/meshbox-studio",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -1102,13 +1104,19 @@
     "1200810383": {
       "fullName": "PIsberg/vibetags",
       "firstSeenAt": "2026-11-02T06:23:47.462Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 25,
           "forks": 6,
           "openIssues": 8
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 25,
+          "forks": 6,
+          "openIssues": 20
         }
       ]
     },
@@ -1125,16 +1133,16 @@
         }
       ]
     },
-    "1207595671": {
-      "fullName": "aervxa/lepse",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
+    "1204856717": {
+      "fullName": "don-petry/don-petry",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 2,
-          "openIssues": 2
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 2,
+          "forks": 0,
+          "openIssues": 0
         }
       ]
     },
@@ -1164,19 +1172,6 @@
         }
       ]
     },
-    "1216243905": {
-      "fullName": "paulananth/edgartools-platform",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1216778045": {
       "fullName": "AndrewDongminYoo/react-native-toolkits-hub",
       "firstSeenAt": "2026-11-02T06:23:47.462Z",
@@ -1195,12 +1190,6 @@
       "firstSeenAt": "2026-10-19T04:52:25.727Z",
       "lastSeenAt": "2026-11-09T06:49:50.644Z",
       "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        },
         {
           "capturedAt": "2026-11-09T06:49:50.644Z",
           "stars": 0,
@@ -1261,6 +1250,19 @@
         }
       ]
     },
+    "1227004606": {
+      "fullName": "go-rotini/.github",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
     "1227213748": {
       "fullName": "Thitic9203/helix",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -1271,6 +1273,19 @@
           "stars": 0,
           "forks": 0,
           "openIssues": 1
+        }
+      ]
+    },
+    "1227666823": {
+      "fullName": "sima87000/My-Projects-Presentations",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
         }
       ]
     },
@@ -1391,6 +1406,19 @@
         }
       ]
     },
+    "1243889840": {
+      "fullName": "NVIDIA-NeMo/Switchyard",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 3671,
+          "forks": 381,
+          "openIssues": 136
+        }
+      ]
+    },
     "1244370433": {
       "fullName": "Claud-Lu/healthguard",
       "firstSeenAt": "2026-10-26T04:57:45.012Z",
@@ -1407,10 +1435,16 @@
     "1246667621": {
       "fullName": "takakionoda-spec/aitech-tokyo",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -1462,12 +1496,6 @@
       "lastSeenAt": "2026-11-09T06:49:50.644Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 5,
-          "forks": 1,
-          "openIssues": 0
-        },
-        {
           "capturedAt": "2026-11-09T06:49:50.644Z",
           "stars": 5,
           "forks": 1,
@@ -1483,6 +1511,19 @@
         {
           "capturedAt": "2026-10-26T04:57:45.012Z",
           "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1253689893": {
+      "fullName": "finvarg/hm-remote",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
           "forks": 0,
           "openIssues": 0
         }
@@ -1552,12 +1593,6 @@
       "lastSeenAt": "2026-11-09T06:49:50.645Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 8,
-          "forks": 12,
-          "openIssues": 98
-        },
-        {
           "capturedAt": "2026-11-09T06:49:50.645Z",
           "stars": 8,
           "forks": 13,
@@ -1586,19 +1621,6 @@
         {
           "capturedAt": "2026-11-16T06:45:20.211Z",
           "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1262782929": {
-      "fullName": "adeelahmad/aloop",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
           "forks": 0,
           "openIssues": 0
         }
@@ -1648,12 +1670,6 @@
       "firstSeenAt": "2026-10-19T04:52:25.727Z",
       "lastSeenAt": "2026-11-09T06:49:50.644Z",
       "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 0
-        },
         {
           "capturedAt": "2026-11-09T06:49:50.644Z",
           "stars": 2,
@@ -1756,23 +1772,16 @@
     "1276229397": {
       "fullName": "0xgingr/misc-scripts",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
-        }
-      ]
-    },
-    "1278936703": {
-      "fullName": "appofun/toolsynk-portfolio",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
+        },
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -1795,37 +1804,17 @@
     "1281318910": {
       "fullName": "Berosa1/navicat-premium-16-4-4-torrent",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
-        }
-      ]
-    },
-    "1281610440": {
-      "fullName": "sam-amirpoor/pulsewatch-backend",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
+        },
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 4,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1281616338": {
-      "fullName": "sam-amirpoor/pulsewatch",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
           "forks": 0,
           "openIssues": 0
         }
@@ -1834,13 +1823,32 @@
     "1284192270": {
       "fullName": "haneoka-gakuen/haneoka",
       "firstSeenAt": "2026-10-12T06:08:51.458Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 31,
           "forks": 4,
           "openIssues": 2
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 37,
+          "forks": 7,
+          "openIssues": 1
+        }
+      ]
+    },
+    "1285228781": {
+      "fullName": "Novatip/novatip-backend",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 63,
+          "openIssues": 68
         }
       ]
     },
@@ -1896,19 +1904,6 @@
         }
       ]
     },
-    "1289855763": {
-      "fullName": "jesus-angel-rodriguez-martinez/workspace",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1290359184": {
       "fullName": "Noisemaker111/jgengine",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -1932,6 +1927,19 @@
           "stars": 7,
           "forks": 0,
           "openIssues": 3
+        }
+      ]
+    },
+    "1291556756": {
+      "fullName": "sl6117/automations",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
         }
       ]
     },
@@ -1974,13 +1982,32 @@
         }
       ]
     },
+    "1298548038": {
+      "fullName": "cvas22/decascan",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 5,
+          "forks": 30,
+          "openIssues": 1
+        }
+      ]
+    },
     "1299941092": {
       "fullName": "Jossiaah/slm-benchmarking-agent",
       "firstSeenAt": "2026-10-12T06:08:51.458Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -2023,32 +2050,6 @@
           "stars": 29,
           "forks": 7,
           "openIssues": 35
-        }
-      ]
-    },
-    "1306381116": {
-      "fullName": "itssourov13/hackergf-ai",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 3,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1307124447": {
-      "fullName": "nrupala/mymilo",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 4
         }
       ]
     },
@@ -2132,6 +2133,19 @@
           "capturedAt": "2026-11-09T06:49:50.644Z",
           "stars": 0,
           "forks": 1,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1311178462": {
+      "fullName": "sammyyaakk/prompt-injection-detector",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
           "openIssues": 0
         }
       ]
@@ -2253,30 +2267,11 @@
         }
       ]
     },
-    "1314675005": {
-      "fullName": "AI45Lab/wt-data-platform-sdk",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 4,
-          "openIssues": 2
-        }
-      ]
-    },
     "1315693886": {
       "fullName": "cwisecarver/fathom",
       "firstSeenAt": "2026-10-19T04:52:25.727Z",
       "lastSeenAt": "2026-11-09T06:49:50.645Z",
       "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 3,
-          "forks": 0,
-          "openIssues": 0
-        },
         {
           "capturedAt": "2026-11-09T06:49:50.645Z",
           "stars": 3,
@@ -2363,19 +2358,6 @@
         }
       ]
     },
-    "1323624759": {
-      "fullName": "nandun9135-beep/developer-tools",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1324015452": {
       "fullName": "salonee-sisodiya/ai-solutions-consultant-portfolio",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -2441,19 +2423,6 @@
         }
       ]
     },
-    "1328159323": {
-      "fullName": "AbdullahBera/hermes-sidekick",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1328879196": {
       "fullName": "SebMZI/SubSpace",
       "firstSeenAt": "2026-10-26T04:57:45.012Z",
@@ -2483,10 +2452,16 @@
     "1330042122": {
       "fullName": "kinukshan/Job-Tracker",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -2525,27 +2500,8 @@
       "lastSeenAt": "2026-11-09T06:49:50.644Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        },
-        {
           "capturedAt": "2026-11-09T06:49:50.644Z",
           "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1335498213": {
-      "fullName": "fahadyaseen0/SaaS-Starter-Template-Boilerplate-for-Next.js-Payload-CMS",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
           "forks": 0,
           "openIssues": 0
         }
@@ -2573,10 +2529,16 @@
     "1341511199": {
       "fullName": "Penedodp/daily-AI-radar",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -2593,19 +2555,6 @@
           "stars": 0,
           "forks": 0,
           "openIssues": 1
-        }
-      ]
-    },
-    "1343746189": {
-      "fullName": "sabinaabdullayeva33/ecommerce-data-platform",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
         }
       ]
     },
@@ -2644,11 +2593,17 @@
     "1345946288": {
       "fullName": "titusajongbah2014-alt/spectral-veil",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 57,
+          "forks": 0,
+          "openIssues": 0
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 59,
           "forks": 0,
           "openIssues": 0
         }
@@ -2661,19 +2616,6 @@
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1347960542": {
-      "fullName": "bitlamas/gatto",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
           "stars": 1,
           "forks": 0,
           "openIssues": 0
@@ -2693,26 +2635,19 @@
         }
       ]
     },
-    "1350468766": {
-      "fullName": "appenzellerdigitalstore-stack/opensourcestack",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1351160371": {
       "fullName": "CoderWDD/indie-products-map",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -2722,26 +2657,19 @@
     "1351227956": {
       "fullName": "Milan-Baldaniya/Milan-Baldaniya",
       "firstSeenAt": "2026-10-12T06:08:51.458Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
-        }
-      ]
-    },
-    "1352732121": {
-      "fullName": "vulpsecula/Spinnet",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
+        },
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
           "forks": 0,
-          "openIssues": 3
+          "openIssues": 0
         }
       ]
     },
@@ -2761,10 +2689,16 @@
     "1352994386": {
       "fullName": "kjuhoho/political-shorts",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 1
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 1
@@ -2800,23 +2734,16 @@
     "1356257596": {
       "fullName": "lttxzmj/proofstack-dataset",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
-        }
-      ]
-    },
-    "1357220553": {
-      "fullName": "cvsandeep0105-netizen/enterprise-ai-real-time-ev-fleet-data-platform",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
+        },
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -2849,26 +2776,19 @@
         }
       ]
     },
-    "1359104425": {
-      "fullName": "TERUZvxght/TERUZvxght",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1360304603": {
       "fullName": "Sharon77770/my-dashboard-be",
       "firstSeenAt": "2026-11-02T06:23:47.462Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
+          "stars": 2,
+          "forks": 1,
+          "openIssues": 0
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 2,
           "forks": 1,
           "openIssues": 0
@@ -2927,19 +2847,6 @@
         }
       ]
     },
-    "1362478084": {
-      "fullName": "chorizo21/Paper-Stacks-Full-Version",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1363183420": {
       "fullName": "Bhanu047/bhanu-Vejendla-portfolio",
       "firstSeenAt": "2026-11-09T06:49:50.645Z",
@@ -2979,16 +2886,16 @@
         }
       ]
     },
-    "1365105306": {
-      "fullName": "robot-globalbanan/Winqsb-Full-Version",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
+    "1365712443": {
+      "fullName": "yisier/rustgrid",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 643,
+          "forks": 54,
+          "openIssues": 3
         }
       ]
     },
@@ -2997,12 +2904,6 @@
       "firstSeenAt": "2026-10-19T04:52:25.727Z",
       "lastSeenAt": "2026-11-09T06:49:50.645Z",
       "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        },
         {
           "capturedAt": "2026-11-09T06:49:50.645Z",
           "stars": 0,
@@ -3014,13 +2915,19 @@
     "1366421362": {
       "fullName": "EMN90909/Noqeri",
       "firstSeenAt": "2026-11-02T06:23:47.462Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 20
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 25
         }
       ]
     },
@@ -3128,32 +3035,6 @@
         }
       ]
     },
-    "1369061502": {
-      "fullName": "blackkiller-1932/Infradrive-Digital-Diary",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1369552948": {
-      "fullName": "bubbiesdreamlife7/Jan-Ai",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1369580217": {
       "fullName": "browneyes69atomy/Anvsoft-Flash-Slideshow-Maker",
       "firstSeenAt": "2026-11-09T06:49:50.644Z",
@@ -3167,19 +3048,6 @@
         }
       ]
     },
-    "1369961183": {
-      "fullName": "yqh-core/dev-tools",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1370620370": {
       "fullName": "disasterboy-41/Kosmik",
       "firstSeenAt": "2026-11-09T06:49:50.644Z",
@@ -3187,32 +3055,6 @@
       "snapshots": [
         {
           "capturedAt": "2026-11-09T06:49:50.644Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1370848080": {
-      "fullName": "enjoy-31/Express-Points",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1371259955": {
-      "fullName": "flamewalker-1920/Project",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -3251,19 +3093,6 @@
         }
       ]
     },
-    "1372357567": {
-      "fullName": "iamzadrot-63/Focus-Booster",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1372366431": {
       "fullName": "summonlabs/Accelerator-Partition-Fabric",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -3277,19 +3106,6 @@
         }
       ]
     },
-    "1372498498": {
-      "fullName": "jopanegra-1985/Fotophire-Slideshow-Maker",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1372639156": {
       "fullName": "mihirbhadak/ApiSip",
       "firstSeenAt": "2026-10-12T06:08:51.458Z",
@@ -3297,19 +3113,6 @@
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1372720753": {
-      "fullName": "komakeule57-maker/frugal-memory",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
           "stars": 1,
           "forks": 0,
           "openIssues": 0
@@ -3368,19 +3171,6 @@
         }
       ]
     },
-    "1374964874": {
-      "fullName": "pether37rusty/Cyberadmin",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1377213179": {
       "fullName": "MaithreshVaddi-27/maithresh.sh",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -3433,19 +3223,6 @@
         }
       ]
     },
-    "1378529365": {
-      "fullName": "mrgutierrezmario/insidertrack-mcp",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 5
-        }
-      ]
-    },
     "1379993732": {
       "fullName": "ZacxDev/muster",
       "firstSeenAt": "2026-10-26T04:57:45.012Z",
@@ -3456,19 +3233,6 @@
           "stars": 1,
           "forks": 1,
           "openIssues": 5
-        }
-      ]
-    },
-    "1381034472": {
-      "fullName": "atlas7649/go-task-timer",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
         }
       ]
     },
@@ -3524,16 +3288,16 @@
         }
       ]
     },
-    "1387131206": {
-      "fullName": "Reltide/reltide",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
+    "1386501599": {
+      "fullName": "rams1052000-ops/ai-product-agentic-lab",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
-          "openIssues": 13
+          "openIssues": 0
         }
       ]
     },
@@ -3550,6 +3314,19 @@
         }
       ]
     },
+    "1387441659": {
+      "fullName": "theunderseer-dev/simplio",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
     "1389714721": {
       "fullName": "ladyluckiuhgbuh0/Vehicle-Manager-Full-Version-Unlocked",
       "firstSeenAt": "2026-11-09T06:49:50.644Z",
@@ -3557,6 +3334,19 @@
       "snapshots": [
         {
           "capturedAt": "2026-11-09T06:49:50.644Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1390370735": {
+      "fullName": "bsingh-2004/GEN_AI",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -3602,16 +3392,16 @@
         }
       ]
     },
-    "1393492711": {
-      "fullName": "Zhanfg/UpstreamRadar",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
+    "1393945447": {
+      "fullName": "canonical/pragma-core",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 181
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 5,
+          "forks": 2,
+          "openIssues": 51
         }
       ]
     },
@@ -3622,19 +3412,6 @@
       "snapshots": [
         {
           "capturedAt": "2026-11-09T06:49:50.644Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1397258842": {
-      "fullName": "tete192356789/K8s-Stackable",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -3693,19 +3470,6 @@
         }
       ]
     },
-    "1400170228": {
-      "fullName": "CLIRevenue/CLIRevenue",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1400772521": {
       "fullName": "carlosleandrobh/personal-website",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -3713,19 +3477,6 @@
       "snapshots": [
         {
           "capturedAt": "2026-11-16T06:45:20.211Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1401270499": {
-      "fullName": "avoseven/olist-data-platform",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -3758,13 +3509,13 @@
         }
       ]
     },
-    "1402039474": {
-      "fullName": "RosevearCreations/ai-data-platform",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
+    "1402190787": {
+      "fullName": "KaneYin/Automated-SPICE-Code-Generation",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -3810,29 +3561,22 @@
         }
       ]
     },
-    "1406806526": {
-      "fullName": "LloydCoder/tinlance-agent-developer",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1407072393": {
       "fullName": "g1331/autsaro",
       "firstSeenAt": "2026-10-09T11:37:23.334Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 3,
           "forks": 1,
           "openIssues": 33
+        },
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 3,
+          "forks": 2,
+          "openIssues": 61
         }
       ]
     },
@@ -3855,29 +3599,10 @@
       "lastSeenAt": "2026-11-09T06:49:50.645Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        },
-        {
           "capturedAt": "2026-11-09T06:49:50.645Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
-        }
-      ]
-    },
-    "1407888103": {
-      "fullName": "agilandeenadhayalan41/research-intelligence-data-platform",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 33
         }
       ]
     },
@@ -3894,19 +3619,6 @@
         }
       ]
     },
-    "1411208564": {
-      "fullName": "VivianSobers/swipeline",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1411513055": {
       "fullName": "vaakx-dev/sand",
       "firstSeenAt": "2026-10-26T04:57:45.012Z",
@@ -3920,391 +3632,14 @@
         }
       ]
     },
-    "1412286854": {
-      "fullName": "abov/courtconnect-ca",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
+    "1413790846": {
+      "fullName": "Shmellyorc/Void.Language",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 2
-        }
-      ]
-    },
-    "1413194046": {
-      "fullName": "daboodah-oss/assistant-usage",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1414873020": {
-      "fullName": "josefchen/muster",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 90,
-          "forks": 1,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1414884982": {
-      "fullName": "zzusec/forkiq",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 128,
-          "forks": 51,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1414892278": {
-      "fullName": "dantaspaulo/reveza",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 13,
-          "forks": 2,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1415050252": {
-      "fullName": "jddevtime/open-lakehouse-compute-fabric",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 277,
-          "forks": 283,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1415101378": {
-      "fullName": "a3app/loft",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 42,
-          "forks": 1,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1415232818": {
-      "fullName": "Cleveland-RD/hivehouse",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 37,
-          "forks": 4,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1415273098": {
-      "fullName": "ekkinox/kronk-jev-game",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1415314040": {
-      "fullName": "wahahalala/SAAS_RBAC",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1415477814": {
-      "fullName": "InsaneArts/opie",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 11,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1415479935": {
-      "fullName": "ydvsamiirrr2007/polar-science-hub",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 2,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1415674932": {
-      "fullName": "ADU773/retail-analytics-lakehouse",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1415725294": {
-      "fullName": "neeruduanusha1012/Sports-Sales-Performance-Hub",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1415756605": {
-      "fullName": "BrOrlandi/miscale-dashboard",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 60,
-          "forks": 10,
-          "openIssues": 3
-        }
-      ]
-    },
-    "1415810146": {
-      "fullName": "bubbleptr/dureview",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 30,
-          "forks": 1,
-          "openIssues": 2
-        }
-      ]
-    },
-    "1415862578": {
-      "fullName": "lahiruweerasingha/spark-distributed-graph-analytics",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1415935623": {
-      "fullName": "Generated-Computers/Locals",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 29,
-          "forks": 0,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1415968608": {
-      "fullName": "alfera-labs/company-use",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 7,
-          "forks": 1,
-          "openIssues": 5
-        }
-      ]
-    },
-    "1416007812": {
-      "fullName": "glmn-ai/vibereceipt",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 19,
-          "forks": 1,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1416013861": {
-      "fullName": "abg5f/Glossyshots",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 14,
-          "forks": 1,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1416061495": {
-      "fullName": "baiibayu/srouter",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 16,
-          "forks": 1,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1416137179": {
-      "fullName": "nazelizurna/blanc-mind-writer",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 7,
-          "forks": 5,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1416182575": {
-      "fullName": "Key-qr/lakehouse-gasto-publico-peru",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 3,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1416299982": {
-      "fullName": "Glawther/CrawlMesh",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 3
-        }
-      ]
-    },
-    "1416425499": {
-      "fullName": "Myeongseok-Kang/claude-bulkhead",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 24,
-          "forks": 1,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1416481730": {
-      "fullName": "olerast67/dela",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 11,
-          "forks": 3,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1416481941": {
-      "fullName": "gautamjajoo/awesome-economics-of-ai",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 4,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1416572000": {
-      "fullName": "santoshshinde2012/lakehouse-quality-gates",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1416614845": {
-      "fullName": "kogungor/popoli",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 9,
           "forks": 0,
           "openIssues": 0
         }
@@ -4323,68 +3658,22 @@
         }
       ]
     },
-    "1416758981": {
-      "fullName": "xavadao/saas-landing-page-simple",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1416759137": {
-      "fullName": "xavadao/saas-landing-page-bold",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1416785023": {
       "fullName": "windy664/Ru41",
       "firstSeenAt": "2026-11-02T06:23:47.462Z",
-      "lastSeenAt": "2026-11-02T06:23:47.462Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
       "snapshots": [
         {
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
-        }
-      ]
-    },
-    "1416985757": {
-      "fullName": "KoaPeat/qingheng-mobile",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
+        },
         {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 34,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1417025177": {
-      "fullName": "Yvngval/ASADI-Assistant",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
+          "capturedAt": "2026-11-23T07:51:37.047Z",
           "stars": 2,
           "forks": 0,
-          "openIssues": 0
+          "openIssues": 3
         }
       ]
     },
@@ -4401,19 +3690,6 @@
         }
       ]
     },
-    "1417254961": {
-      "fullName": "nurettincoban/claude-resume",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 5,
-          "forks": 1,
-          "openIssues": 1
-        }
-      ]
-    },
     "1417276996": {
       "fullName": "khakk763-del/omega_toolkit",
       "firstSeenAt": "2026-11-02T06:23:47.462Z",
@@ -4423,331 +3699,6 @@
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 0,
           "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1417549571": {
-      "fullName": "cromford-ai/cromford",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 23,
-          "forks": 11,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1417636735": {
-      "fullName": "aws-samples/sample-agentic-data-ingestion",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 7,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1417702437": {
-      "fullName": "lintsinghua/oops",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 14,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1417739003": {
-      "fullName": "WhitenWhiten/topophany",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 20,
-          "forks": 0,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1417986602": {
-      "fullName": "rykou/ringdeck",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 6,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1418187691": {
-      "fullName": "ymatrix1/vantage",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 25,
-          "forks": 0,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1418204810": {
-      "fullName": "InukaAsith/TwinDesk",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 119,
-          "forks": 11,
-          "openIssues": 2
-        }
-      ]
-    },
-    "1418228530": {
-      "fullName": "deeeeone/gitdrive",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 128,
-          "forks": 11,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1418249374": {
-      "fullName": "PaulSedra/SparkControlPlane",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1418274706": {
-      "fullName": "quietbyte-hq/dev-tools-by-the-numbers",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1418287780": {
-      "fullName": "Joe-CST/axiom-recovery-library",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 19,
-          "forks": 1,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1418643214": {
-      "fullName": "Entelligence-AI/agentplay",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 255,
-          "forks": 12,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1418649435": {
-      "fullName": "jorgefgin/madrid-weather-pyspark",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1418664811": {
-      "fullName": "Ddongdongdong/ship-a-big-mac",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 23,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1418760219": {
-      "fullName": "29ardayildiz/OrbMet",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 13,
-          "forks": 1,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1418796528": {
-      "fullName": "dhruvpitroda20-code/MemoryVoid",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 9,
-          "forks": 2,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1418833374": {
-      "fullName": "zekigalip/AgentCouncil",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 15,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1418870464": {
-      "fullName": "Graphicle-AI/graphicle",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 301,
-          "forks": 24,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1419005354": {
-      "fullName": "musab-abukaraki-66/signalforge",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1419027666": {
-      "fullName": "Himanshu-Sheta/ai-native-etl-automation",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1419049553": {
-      "fullName": "KarimELMERNISSI/Cohort-Studio",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 3,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1419172946": {
-      "fullName": "rafidaaziz23/assay",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 2
-        }
-      ]
-    },
-    "1419184402": {
-      "fullName": "47thtechcorner/RayCodes_LFM-2.5-A2B",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1419580377": {
-      "fullName": "EquinoxWN/idempotent-backfill-kit",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1419746698": {
-      "fullName": "lisbeth718/agent-setup",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 13,
-          "forks": 1,
           "openIssues": 0
         }
       ]
@@ -4765,32 +3716,6 @@
         }
       ]
     },
-    "1420031457": {
-      "fullName": "DaniyalHayat/riskflow-credit-fraud",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1420047948": {
-      "fullName": "guolola/SoftJL",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 69,
-          "forks": 4,
-          "openIssues": 0
-        }
-      ]
-    },
     "1420128542": {
       "fullName": "francisown/filingcopilot",
       "firstSeenAt": "2026-10-26T04:57:45.012Z",
@@ -4800,279 +3725,6 @@
           "capturedAt": "2026-10-26T04:57:45.012Z",
           "stars": 0,
           "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1420199624": {
-      "fullName": "drthe92/rad",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1420261569": {
-      "fullName": "ShadowSwaps/REA-Reconstruction-Companion",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 79,
-          "forks": 10,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1420296553": {
-      "fullName": "AqibJavedZeepalm/stackyard",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 39,
-          "forks": 2,
-          "openIssues": 5
-        }
-      ]
-    },
-    "1420373553": {
-      "fullName": "morluto/generate-social-preview",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 36,
-          "forks": 3,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1420376360": {
-      "fullName": "tetriz-ai/tetriz-harness",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 18,
-          "forks": 1,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1420457088": {
-      "fullName": "mahnoor114/pak-climate-portal",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1420799810": {
-      "fullName": "Key-qr/obra-parada",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1420855166": {
-      "fullName": "mofan6/Timoa",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 10,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1420944742": {
-      "fullName": "Vrajm12/astraforge",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 3,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1420962553": {
-      "fullName": "MarcAparisiTFG/portkeeper",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 22,
-          "forks": 4,
-          "openIssues": 9
-        }
-      ]
-    },
-    "1421084922": {
-      "fullName": "Abhishekanand19/orbit-connected-agents",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1421146523": {
-      "fullName": "Dandan566666/metric-agora",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1421163957": {
-      "fullName": "kzndotsh/skills",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1421166573": {
-      "fullName": "orylite/lindyson-ai",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 31,
-          "forks": 18,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1421187095": {
-      "fullName": "thegeneralist01/tern-projects",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 8,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1421424488": {
-      "fullName": "zerocostaipro/awesome-zerocost-ai",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1421464531": {
-      "fullName": "ebouther/opencode-unlimited-proxy",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 16,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1421481998": {
-      "fullName": "CristobalSantana/ai-ml-questions",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1421507165": {
-      "fullName": "wave2234/recipe-nook",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 19,
-          "forks": 1,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1421757575": {
-      "fullName": "your-moon/moon",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 4
-        }
-      ]
-    },
-    "1422040671": {
-      "fullName": "longhaiqwe/oh-my-x",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 20,
-          "forks": 4,
           "openIssues": 0
         }
       ]
@@ -5090,123 +3742,6 @@
         }
       ]
     },
-    "1422138666": {
-      "fullName": "Limatura/tessera",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 28,
-          "forks": 1,
-          "openIssues": 26
-        }
-      ]
-    },
-    "1422194682": {
-      "fullName": "KrishivAI/krishiv-engine",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 2
-        }
-      ]
-    },
-    "1422519523": {
-      "fullName": "devYRPauli/putaway",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 5,
-          "forks": 1,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1422553061": {
-      "fullName": "Faizan-khan144/appui",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1422563670": {
-      "fullName": "Faizan-khan144/awesome-free-ai",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1422600544": {
-      "fullName": "Anixi9/suomi-clipboard",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 5,
-          "forks": 0,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1422606055": {
-      "fullName": "pavan-badempet/AI-Healthcare-System",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1422648084": {
-      "fullName": "morethanrealio/brambit",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 19,
-          "forks": 3,
-          "openIssues": 23
-        }
-      ]
-    },
-    "1422791040": {
-      "fullName": "Parallel-Frontier-Labs/frontier-connect",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
     "1422824609": {
       "fullName": "1khvled/ai-capital-tracker",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -5214,266 +3749,6 @@
       "snapshots": [
         {
           "capturedAt": "2026-11-16T06:45:20.211Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1422965644": {
-      "fullName": "ziaochina/turnkey-docker-pipeline",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1423048979": {
-      "fullName": "NekroAI/qantrip",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 6,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1423190069": {
-      "fullName": "justxor/deepseek-local-guide-ru",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 95,
-          "forks": 17,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1423289177": {
-      "fullName": "merdanturan/spacue",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 8,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1423468396": {
-      "fullName": "RiccardoNocita/Jailed-Claude",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 1,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1423551208": {
-      "fullName": "KD5RYN/b123d-print",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1423560048": {
-      "fullName": "YangShusen2001/pvf-utility-rust",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1423571477": {
-      "fullName": "AndersonMikaelJr/ans-operadoras-pipeline",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1423612595": {
-      "fullName": "StudioCordillera/songs-of-syx-ai-assistant",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1423627652": {
-      "fullName": "AlienTechSoftware/notecraft",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 10,
-          "forks": 3,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1423770820": {
-      "fullName": "eliasbiondo/antirion",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 25,
-          "forks": 2,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1423874802": {
-      "fullName": "BlackAngel242/MyTeam",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 34,
-          "forks": 0,
-          "openIssues": 1
-        }
-      ]
-    },
-    "1423939286": {
-      "fullName": "NDarch-9/RAG-Architecture-with-Privacy-Guardrails",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1423982435": {
-      "fullName": "Fazmin/cve-intel",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 48,
-          "forks": 3,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1424034918": {
-      "fullName": "vishal-240/personal-productivity-tool",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1424162787": {
-      "fullName": "Murathanx12/AEGIS-FINANCE-SHOWCASE",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1424511219": {
-      "fullName": "lord-kirby-kirk69/Athena",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1424568894": {
-      "fullName": "kzndotsh/companion",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 2,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1424987505": {
-      "fullName": "gmoni3240-cloud/dailytools-ai",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 1,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1425062873": {
-      "fullName": "ArmadilloArmada/hustle-niche-digest",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -5500,45 +3775,6 @@
       "snapshots": [
         {
           "capturedAt": "2026-10-26T04:57:45.012Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1425108914": {
-      "fullName": "membraince/membraince-code",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1425110503": {
-      "fullName": "datagusto/datagusto-platform-deploy",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
-          "stars": 0,
-          "forks": 0,
-          "openIssues": 0
-        }
-      ]
-    },
-    "1425112538": {
-      "fullName": "hiamtrung103/ai-portfolio",
-      "firstSeenAt": "2026-10-19T04:52:25.727Z",
-      "lastSeenAt": "2026-10-19T04:52:25.727Z",
-      "snapshots": [
-        {
-          "capturedAt": "2026-10-19T04:52:25.727Z",
           "stars": 0,
           "forks": 0,
           "openIssues": 0
@@ -5919,6 +4155,19 @@
           "stars": 6,
           "forks": 3,
           "openIssues": 2
+        }
+      ]
+    },
+    "1427300085": {
+      "fullName": "mahikazi/secure-personal-automation",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
         }
       ]
     },
@@ -6858,6 +5107,19 @@
         }
       ]
     },
+    "1432419240": {
+      "fullName": "manan-paneri-99/open-tableplus",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
     "1432433089": {
       "fullName": "sihabsantydwi/laravel-query-sentinel",
       "firstSeenAt": "2026-10-26T04:57:45.012Z",
@@ -7491,6 +5753,19 @@
           "capturedAt": "2026-11-02T06:23:47.462Z",
           "stars": 20,
           "forks": 5,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1435963603": {
+      "fullName": "morsalin1342/adminer-docker",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
           "openIssues": 0
         }
       ]
@@ -9172,6 +7447,19 @@
         }
       ]
     },
+    "1445136671": {
+      "fullName": "sitespanel/adminer-docker",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
     "1445160289": {
       "fullName": "hoangtung386/LearningSparkV2-Python",
       "firstSeenAt": "2026-11-09T06:49:50.645Z",
@@ -9401,6 +7689,19 @@
         {
           "capturedAt": "2026-11-16T06:45:20.211Z",
           "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1446297932": {
+      "fullName": "adeoluo/ml-graph-compiler",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
           "forks": 0,
           "openIssues": 0
         }
@@ -9830,6 +8131,19 @@
         {
           "capturedAt": "2026-11-09T06:49:50.644Z",
           "stars": 11,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1449399066": {
+      "fullName": "adeoluo/llm-vuln-scanner",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 0,
           "forks": 0,
           "openIssues": 0
         }
@@ -10810,6 +9124,19 @@
         }
       ]
     },
+    "1454423686": {
+      "fullName": "osh-labs/TiffinDB",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
     "1454436747": {
       "fullName": "giuliodali/ha-db-storage-manager",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -10901,6 +9228,19 @@
         }
       ]
     },
+    "1455095839": {
+      "fullName": "hindal3mri/url-shortener-api",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
     "1455103196": {
       "fullName": "FabienEphKa/SKORPIA",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -10922,6 +9262,19 @@
         {
           "capturedAt": "2026-11-16T06:45:20.211Z",
           "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1455280713": {
+      "fullName": "biin95/rewards-runner",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
           "forks": 0,
           "openIssues": 0
         }
@@ -11317,6 +9670,19 @@
         }
       ]
     },
+    "1457962193": {
+      "fullName": "Code-By-Adarsh/adarsh-portfolio",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
     "1457986746": {
       "fullName": "JanVencl/graphbuff",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -11481,6 +9847,19 @@
         {
           "capturedAt": "2026-11-16T06:45:20.211Z",
           "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1458801556": {
+      "fullName": "Pepperlena/brand-naming-strategist",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
           "forks": 0,
           "openIssues": 0
         }
@@ -11798,6 +10177,58 @@
         }
       ]
     },
+    "1459405881": {
+      "fullName": "MrBorisov/infra-panel-public",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 2,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1459432503": {
+      "fullName": "juanfiguera/subsola",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 2,
+          "forks": 0,
+          "openIssues": 1
+        }
+      ]
+    },
+    "1459478667": {
+      "fullName": "JsonLee12138/Ruum",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 10,
+          "forks": 1,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1459508398": {
+      "fullName": "shihao101/jiutouniao",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 12,
+          "forks": 1,
+          "openIssues": 0
+        }
+      ]
+    },
     "1459520653": {
       "fullName": "KevinLjb/tide-island",
       "firstSeenAt": "2026-11-16T06:45:20.211Z",
@@ -11992,6 +10423,1462 @@
           "openIssues": 0
         }
       ]
+    },
+    "1459704966": {
+      "fullName": "guuguo/remodeck",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 11,
+          "forks": 1,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1459847985": {
+      "fullName": "paxoscn/darabonba-rust-generator",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1459889609": {
+      "fullName": "ekido-ai/ekido-infra",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1459911765": {
+      "fullName": "ishandutta2007/Awesome-Global-High-Availability-Test-Data-Centers",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1460103830": {
+      "fullName": "mhmmdhaghjoo/mhmmdhaghjoo",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1460357751": {
+      "fullName": "s-warren725/solana-node-notes",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 89,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1460558242": {
+      "fullName": "Vecshield/Markwright",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 9,
+          "forks": 1,
+          "openIssues": 1
+        }
+      ]
+    },
+    "1461190477": {
+      "fullName": "williamdh457/claude-anti-ban",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 19,
+          "forks": 2,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1461369084": {
+      "fullName": "alexFinn97/scaffolder-for-optimizely",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 1
+        }
+      ]
+    },
+    "1461389880": {
+      "fullName": "chuxuan861119/zhichan-xiaozhan-work",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 170,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1461402916": {
+      "fullName": "withnic/knit",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1461492064": {
+      "fullName": "NonOps/nosrc",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 2,
+          "forks": 1,
+          "openIssues": 19
+        }
+      ]
+    },
+    "1461602747": {
+      "fullName": "sv8vkwmfr7-create/AutoSkill",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1461635638": {
+      "fullName": "saeedkhoury/pro-build",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 3,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1461650867": {
+      "fullName": "LucasDevKid9/visual-3d-forge",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1461765759": {
+      "fullName": "anonymous14725/nlcl",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 3
+        }
+      ]
+    },
+    "1462134610": {
+      "fullName": "Directoryops/directory-ops",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 14,
+          "forks": 5,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1462157496": {
+      "fullName": "russell-dot-js/mullet",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 11,
+          "forks": 0,
+          "openIssues": 1
+        }
+      ]
+    },
+    "1462199972": {
+      "fullName": "DHURJATI-JS/elvin-autonomous-coding-agent",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 7,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1462252286": {
+      "fullName": "daoif/tokless",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 31,
+          "forks": 3,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1462530097": {
+      "fullName": "TominoCZ/Photone",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 2,
+          "forks": 1,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1462810208": {
+      "fullName": "Echoxiawan/Astra",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 68,
+          "forks": 6,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1462900143": {
+      "fullName": "sanja1926/powertoys-averin-workspace",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 147,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1462906558": {
+      "fullName": "Everett131113/impor-lang",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463144034": {
+      "fullName": "aarav1rajanikanthan-ops/InfraPulse",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463313373": {
+      "fullName": "damian-stankowski/laptop-to-prod",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463324333": {
+      "fullName": "bariiqmalik/cityfix-infrastructure-prioritizer",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463325905": {
+      "fullName": "baryalkhan2419-FAST/microsoft-outlook-callorin",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 146,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463328520": {
+      "fullName": "AhmadHuzaifa/microsoft-project-cerrilia",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 147,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463330274": {
+      "fullName": "payalkhimani/microsoft-sharepoint-velrolia",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 148,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463331741": {
+      "fullName": "hiteshrao1022006-ship-it/microsoft-visio-orveven",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 146,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463340587": {
+      "fullName": "Slyverr/inifra",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 5,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463438086": {
+      "fullName": "asiifdev/infra-copilot-ai-server-control-panel",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 2,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463467304": {
+      "fullName": "VortexPerfumer/awesome-ai-tools",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 2,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463529570": {
+      "fullName": "imseantang/soloership",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463620305": {
+      "fullName": "mikomagni/alfred-claude-chat",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 11,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463664909": {
+      "fullName": "replit/amuse",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 148,
+          "forks": 24,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463666568": {
+      "fullName": "beyondtahir/beyondgtaclips",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 140,
+          "forks": 19,
+          "openIssues": 1
+        }
+      ]
+    },
+    "1463683138": {
+      "fullName": "INK-Q/agy-fast",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 638,
+          "forks": 38,
+          "openIssues": 7
+        }
+      ]
+    },
+    "1463700448": {
+      "fullName": "root-ali/tstui",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 3,
+          "forks": 1,
+          "openIssues": 1
+        }
+      ]
+    },
+    "1463808469": {
+      "fullName": "tikhomirov/settings-codegen",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1463898340": {
+      "fullName": "fhfqndj/skills-kit",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 2,
+          "forks": 0,
+          "openIssues": 7
+        }
+      ]
+    },
+    "1464048693": {
+      "fullName": "typemaid/typemaid",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 3,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1464141260": {
+      "fullName": "lza6/ai-prompt-library",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 6,
+          "forks": 4,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1464337897": {
+      "fullName": "krishnasharma2212/stream-clip-machine",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 12,
+          "forks": 3,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1464339831": {
+      "fullName": "aether-aiagent/aether",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 41,
+          "forks": 1,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1464372163": {
+      "fullName": "Vlevisky/Encosta-Segura-SO-GS",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1464378708": {
+      "fullName": "chenx5452321/ysm-ai-engine",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 30,
+          "forks": 4,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1464397309": {
+      "fullName": "ridloabelian/waflare",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 17,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1464500478": {
+      "fullName": "PiotrFilipowicz/UIAGen",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1464531974": {
+      "fullName": "ComfyShop-ORG/ComfyShop",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 3,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1464899108": {
+      "fullName": "Wasabi2575/dsh-workflow-canvas",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 12,
+          "forks": 2,
+          "openIssues": 1
+        }
+      ]
+    },
+    "1465154438": {
+      "fullName": "BioAIEvolu/dsh-superagent-ptc",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 4,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1465302754": {
+      "fullName": "rar-zip/paste2run",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1465501014": {
+      "fullName": "Daroumm/ComfyUI-FlowLinks",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 3,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1465511622": {
+      "fullName": "wozniakalan323-bit/opencode-project-workbench",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 148,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1465513790": {
+      "fullName": "zavi2997-droid/claude-code-agent-workspace",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 147,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1465526334": {
+      "fullName": "marketzy/codex-cli-repo-workbench",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 145,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1465573855": {
+      "fullName": "moasko/appforge-studio",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1465581783": {
+      "fullName": "nikvladimirovich2/ai-devteam",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 12
+        }
+      ]
+    },
+    "1465640648": {
+      "fullName": "kenseiAmit/multi-agent-banking-system",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1465732633": {
+      "fullName": "diezo/OpenPaaS",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1465760283": {
+      "fullName": "prajwaljeevan50-web/openclaw-personal-workspace",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 148,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1465922118": {
+      "fullName": "fabriqant/fortcloud",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466119049": {
+      "fullName": "theshewaspretty/rei",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 5,
+          "forks": 1,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466119214": {
+      "fullName": "azhuka/pantau-server",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466139232": {
+      "fullName": "A1T888/portfolio-project-atlas",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466219162": {
+      "fullName": "nashibbhattrai766-max/homelab-overview",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466272233": {
+      "fullName": "w01fb0ss/PiBot",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 447,
+          "forks": 60,
+          "openIssues": 3
+        }
+      ]
+    },
+    "1466391586": {
+      "fullName": "bbalu923-create/balu-mass-smart-ai",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466449188": {
+      "fullName": "ShioUmiusi/Intern.skill",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 12,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466546866": {
+      "fullName": "youssefco1999-hash/aiseesoft-launch-pro",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 338,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466547889": {
+      "fullName": "yrf15gamin-pixel/ashampoo-winoptimizer-pro",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 339,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466549501": {
+      "fullName": "dillithdillith4-cell/autodesk-cfd",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 340,
+          "forks": 1,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466550855": {
+      "fullName": "Redwannn/avid-media-composer",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 338,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466552156": {
+      "fullName": "juniordroid/better-discord-client",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 340,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466553379": {
+      "fullName": "Urvee003/bloxshade-for-roblox",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 339,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466560083": {
+      "fullName": "Dhruv2710-hub/cellebrite-ufed",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 340,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466561146": {
+      "fullName": "CertificateVerfication/chimera-utility",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 339,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466562118": {
+      "fullName": "fern84-svg/cinema-4d-desktop",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 339,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466562460": {
+      "fullName": "Matia442/cinema-4d-utility",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 338,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466572590": {
+      "fullName": "Gobjb/directory-opus-launch",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 338,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466583654": {
+      "fullName": "drillryte/easy-worship",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 338,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466630951": {
+      "fullName": "josephyoung28/capcut-seedance-win",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 410,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466670082": {
+      "fullName": "castro-vivek-31/rhino-8-win",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 419,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466684870": {
+      "fullName": "eastspaper6-cmyk/ninjatrader-bot",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 338,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466700629": {
+      "fullName": "wandesign09/rhino-8-win",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 418,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466710080": {
+      "fullName": "dongarenikhilit047-star/portfolio-rebalancer",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 338,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466721396": {
+      "fullName": "edward-polat/final-cut-win",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 415,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466745218": {
+      "fullName": "repoquiet21/unreal-launcher-win",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 404,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466747904": {
+      "fullName": "chongyangzhang92-hub/Sol-Next",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 17,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466753656": {
+      "fullName": "YASIRCAMPBELL2/acrobat-pro-win",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 425,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466762026": {
+      "fullName": "Aroralayla99/capcut-seedance-win",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 427,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466776847": {
+      "fullName": "Adabi0304/studioonepro7-release",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 339,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466783475": {
+      "fullName": "praseesh369/youtube-ai-video-editing-system",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 337,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1466963176": {
+      "fullName": "javierportillo/comfyui-bus",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 8,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1467144520": {
+      "fullName": "Castro2468/PersonalAutomationEffort",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1467166350": {
+      "fullName": "gasbugs/owasp-llm-application-security-lab",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1467180182": {
+      "fullName": "last-sociable-orange/KicadLibGui-LCSC",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1467213624": {
+      "fullName": "RB-Isiaq/ai_engineering",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 1
+        }
+      ]
+    },
+    "1467257970": {
+      "fullName": "fluffyTighnari/Levier",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1467356216": {
+      "fullName": "Subhadeep998/Awesome-Biotechnology",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1467492715": {
+      "fullName": "ianloe/TS-harness",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1467604215": {
+      "fullName": "Emmilymaciell/relatorio-executivo-automatizado",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1467610221": {
+      "fullName": "sabira-khan/text2sql-bench",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1467711099": {
+      "fullName": "kostruband-blip/privacy",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1468074416": {
+      "fullName": "xiaobo-coder/AI4SE-Atlas",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 1,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1468202568": {
+      "fullName": "crowndbrdev/crownd",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1468252601": {
+      "fullName": "tendulkar1976/Argus-Ai-Agent",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1468278647": {
+      "fullName": "vssanjaybabuofficial/PathTrace",
+      "firstSeenAt": "2026-11-23T07:51:37.046Z",
+      "lastSeenAt": "2026-11-23T07:51:37.046Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.046Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1468346199": {
+      "fullName": "salmankhalid7/Visual2Code",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
+    },
+    "1468436273": {
+      "fullName": "labelmatrix-com/LabelMatrix-LM-",
+      "firstSeenAt": "2026-11-23T07:51:37.047Z",
+      "lastSeenAt": "2026-11-23T07:51:37.047Z",
+      "snapshots": [
+        {
+          "capturedAt": "2026-11-23T07:51:37.047Z",
+          "stars": 0,
+          "forks": 0,
+          "openIssues": 0
+        }
+      ]
     }
   },
   "featuredRepositories": {
@@ -12003,9 +11890,17 @@
       "fullName": "dbeaver/dbeaver",
       "featuredAt": "2026-10-09T11:37:34.118Z"
     },
+    "156613410": {
+      "fullName": "avaje/avaje-inject",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
     "235901813": {
       "fullName": "PostHog/posthog",
       "featuredAt": "2026-10-19T04:52:34.746Z"
+    },
+    "515204860": {
+      "fullName": "infiniflow/infinity",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
     },
     "574588439": {
       "fullName": "ytsaurus/ytsaurus",
@@ -12098,6 +11993,14 @@
     "1344466793": {
       "fullName": "oomol-lab/open-flow",
       "featuredAt": "2026-11-16T06:45:31.561Z"
+    },
+    "1345946288": {
+      "fullName": "titusajongbah2014-alt/spectral-veil",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1365712443": {
+      "fullName": "yisier/rustgrid",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
     },
     "1401476500": {
       "fullName": "QingYunA/answer-me-with-html",
@@ -12554,7 +12457,71 @@
     "1459547847": {
       "fullName": "ishandutta2007/Awesome-Full-SaaS-Data-Resiliency-Cloud",
       "featuredAt": "2026-11-16T06:45:31.561Z"
+    },
+    "1463330274": {
+      "fullName": "payalkhimani/microsoft-sharepoint-velrolia",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1463331741": {
+      "fullName": "hiteshrao1022006-ship-it/microsoft-visio-orveven",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1463683138": {
+      "fullName": "INK-Q/agy-fast",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1463700448": {
+      "fullName": "root-ali/tstui",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1465511622": {
+      "fullName": "wozniakalan323-bit/opencode-project-workbench",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1465513790": {
+      "fullName": "zavi2997-droid/claude-code-agent-workspace",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1465526334": {
+      "fullName": "marketzy/codex-cli-repo-workbench",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1465760283": {
+      "fullName": "prajwaljeevan50-web/openclaw-personal-workspace",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1466119049": {
+      "fullName": "theshewaspretty/rei",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1466272233": {
+      "fullName": "w01fb0ss/PiBot",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1466700629": {
+      "fullName": "wandesign09/rhino-8-win",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1466721396": {
+      "fullName": "edward-polat/final-cut-win",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1466745218": {
+      "fullName": "repoquiet21/unreal-launcher-win",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1466753656": {
+      "fullName": "YASIRCAMPBELL2/acrobat-pro-win",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1466762026": {
+      "fullName": "Aroralayla99/capcut-seedance-win",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
+    },
+    "1466783475": {
+      "fullName": "praseesh369/youtube-ai-video-editing-system",
+      "featuredAt": "2026-11-23T07:51:45.696Z"
     }
   },
-  "lastSuccessfulRun": "2026-11-16T06:45:31.561Z"
+  "lastSuccessfulRun": "2026-11-23T07:51:45.696Z"
 }
